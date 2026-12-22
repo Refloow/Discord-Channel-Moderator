@@ -48,13 +48,12 @@ An free open source, discord moderation bot that helps you restrict certain thin
   </a>
 </p>
 
+> [!TIP]
+> **Want to host this bot 24/7 on your own PC without leaving a terminal open?**
+> Use **[Refloow Process Manager](https://github.com/Refloow/Refloow-Process-Manager)** — our free, open-source, 100% local desktop supervisor for Windows, Linux, and macOS. It runs silently from your system tray, streams live logs, protects your bot token's daily session limit with exponential-backoff crash recovery, and starts automatically after OS reboots.
+>
+> **Get it:** [Microsoft Store](https://apps.microsoft.com/detail/9NJHN3VLB4H2) · [Download & Overview](https://refloow.com/open-source-software/refloow-process-manager) · [Discord Bot 24/7 Setup Guide](https://refloow.com/open-source-software/guides/how-to-run-discord-bot-24-7-free-pc)
 
-
-<p align= "center">
-  <a href="https://refloow.com/cdonate" target="_blank">
-  <img src="https://img.shields.io/badge/-CRYPTO%20Donations-red">
-  </a>
-</p>
 
 <h3 align= "center"> Leave a star, we push updates based on activity </h3>
 
