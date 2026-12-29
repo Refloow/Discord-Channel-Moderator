@@ -94,7 +94,7 @@ const method = require('./app/methods.js');
 const package = require('./package.json');
 const v = package.version;
 const diagnostics = require('dcm-diagnostics')
-const config = require('./settings/config.js')
+const config = require('./Settings/config.js')
 
 // Basic infomations display on startup
 
