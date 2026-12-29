@@ -65,7 +65,7 @@ MessageOnDelete_3: "@here Sorry, this channel only allows refloow.com URLS", // 
 
 Allowed_Channel_4: "", // In this configured channel
 Allowed_URL_in_Channel_4: "discord.com", // This link will be allowed, any other links will be deleted.
-MessageOnDelete_5: "@here Sorry, this channel only allows discord.com URLS", // Message sent in dms after deleting an message
+MessageOnDelete_4: "@here Sorry, this channel only allows discord.com URLS", // Message sent in dms after deleting an message
 
 Allowed_Channel_5: "", // In this configured channel
 Allowed_URL_in_Channel_5: "twitter.com", // This link will be allowed, any other links will be deleted.
